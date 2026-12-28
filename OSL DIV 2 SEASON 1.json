@@ -1,6 +1,6 @@
 {
-	"Name": "OSL Season 7 Cross Ping V2",
-	"Version": 1797331226,
+	"Name": "OSL Season 7 Cross Ping",
+	"Version": 1798448782,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "Cross Ping counts as playing across regions with NEA vs SEA Not being counted.",
 	"Tiers": [
@@ -68,10 +68,10 @@
 				"89",
 				"90",
 				"96",
-				"296",
 				"99",
 				"100",
 				"103",
+				"325",
 				"275",
 				"105",
 				"106",
@@ -87,6 +87,8 @@
 				"290",
 				"287",
 				"120",
+				"122",
+				"326",
 				"304",
 				"128",
 				"254",
@@ -120,6 +122,7 @@
 				"159",
 				"165",
 				"244",
+				"321",
 				"166",
 				"168",
 				"283",
@@ -143,6 +146,7 @@
 				"188",
 				"189",
 				"215",
+				"322",
 				"256",
 				"195",
 				"196",
@@ -225,10 +229,6 @@
 					"250",
 					"210",
 					"160"
-				],
-				[
-					"198",
-					"283"
 				]
 			]
 		},
@@ -254,6 +254,7 @@
 				"173",
 				"187",
 				"215",
+				"323",
 				"317",
 				"196",
 				"198",
@@ -296,22 +297,22 @@
 				"169",
 				"170",
 				"173",
-				"317",
+				"323",
 				"196",
 				"161",
 				"204",
 				"214"
 			],
-			"SurvivorComboPerkBans": [
-				[
-					"102",
-					"21"
-				]
-			],
+			"SurvivorComboPerkBans": [],
 			"KillerComboPerkBans": [
 				[
 					"250",
 					"210"
+				],
+				[
+					"250",
+					"160",
+					"220"
 				]
 			]
 		},
@@ -331,8 +332,8 @@
 				"69",
 				"76",
 				"80",
+				"296",
 				"92",
-				"102",
 				"112",
 				"253",
 				"121",
@@ -507,9 +508,7 @@
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [],
-			"ItemWhitelist": [
-				5
-			],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -708,6 +707,7 @@
 			],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [
+				"312",
 				"69"
 			],
 			"SurvivorComboPerkBans": [],
@@ -1306,6 +1306,7 @@
 			"SurvivorIndvPerkBans": [
 				"10",
 				"246",
+				"312",
 				"58",
 				"63",
 				"64",
@@ -2399,9 +2400,7 @@
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [
-				"102"
-			],
+			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
@@ -2709,10 +2708,7 @@
 				662,
 				673
 			],
-			"ItemWhitelist": [
-				5,
-				0
-			],
+			"ItemWhitelist": [],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
@@ -2762,7 +2758,6 @@
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [
 				"8",
-				"50",
 				"65"
 			],
 			"SurvivorComboPerkBans": [],
@@ -2837,7 +2832,6 @@
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [
 				"8",
-				"50",
 				"65"
 			],
 			"SurvivorComboPerkBans": [],
@@ -3325,7 +3319,7 @@
 			"ItemWhitelist": [
 				0,
 				5,
-				8
+				7
 			],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -3340,7 +3334,11 @@
 					]
 				},
 				"Med-Kit": {
-					"Addons": []
+					"Addons": [
+						0,
+						1,
+						2
+					]
 				},
 				"Toolbox": {
 					"Addons": []
@@ -3402,8 +3400,7 @@
 			],
 			"ItemWhitelist": [
 				5,
-				0,
-				8
+				0
 			],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -3496,7 +3493,7 @@
 		{
 			"Name": "The Terrifier",
 			"KillerNotes": "",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
 				0
 			],
