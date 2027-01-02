@@ -1,6 +1,6 @@
 {
 	"Name": "OSL Season 7 Cross Ping",
-	"Version": 1798448782,
+	"Version": 1798848748,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "Cross Ping counts as playing across regions with NEA vs SEA Not being counted.",
 	"Tiers": [
@@ -334,6 +334,7 @@
 				"80",
 				"296",
 				"92",
+				"102",
 				"112",
 				"253",
 				"121",
